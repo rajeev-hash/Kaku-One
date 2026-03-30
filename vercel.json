@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "outputDirectory": "server/static",
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/index-v2.html"
+    }
+  ]
+}
